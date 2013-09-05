@@ -13,10 +13,10 @@ Repositories
 Repositories are available for both [p2](http://www.eclipse.org/equinox/p2/) and [Bndtools](http://bndtools.org).  Right-click on the appropriate link, choose Copy Link, and paste the URL into the corresponding repository tool.
 
 ### Bndtools
-* [v1.0.0](http://bryanhunt.github.com/eMongo/releases/1.0.0/index.xml.gz) -- Preview subject to rebuild
+* [v1.0.0](http://bryanhunt.github.com/eMongo/releases/1.0.0/index.xml.gz)
 
 ### p2
-* [v1.0.0](http://bryanhunt.github.com/eMongo/releases/1.0.0/) -- Preview subject to rebuild
+* [v1.0.0](http://bryanhunt.github.com/eMongo/releases/1.0.0/)
 
 Documentation
 -------------
