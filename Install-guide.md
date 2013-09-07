@@ -11,6 +11,8 @@ Bndtools
 
 ![](http://bryanhunt.github.io/eMongo/web/install/bndtools_2.png)
 
+If you will be using the JUnit utilities in eMongo, you will also need to add the [eUnit](https://github.com/BryanHunt/eUnit/wiki) repository.  Please see the eUnit [Install Guide](https://github.com/BryanHunt/eUnit/wiki/Install-guide) for further instructions.
+
 It may be easier to use the Source tab to make the changes since you will probably want to include ${ext.repositories.-plugin} and my 3rd party libraries.  For example:
 
 ![](http://bryanhunt.github.io/eMongo/web/install/bndtools_3.png)
