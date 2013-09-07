@@ -46,14 +46,23 @@ The eMongo JUnit utilities depends on eUnit, JUnit, and Hamcrest.  You may use a
 
 * In the target editor, click **Add...**
 * Select **Software Site** then click **Next**
-* Work with: http://bryanhunt.github.com/eMongo/releases/1.0.0/ (use the URL for the appropriate relsease version) and press **Return**
+* Work with: http://bryanhunt.github.com/eUnit/releases/1.0.0/ (use the URL for the appropriate relsease version) and press **Return**
 Check **eUnit** then click **Finish**
 
 ![](http://bryanhunt.github.io/eMongo/web/install/target_definition_4.png)
+
+###Add the eMongo repository.
+
+* In the target editor, click **Add...**
+* Select **Software Site** then click **Next**
+* Work with: http://bryanhunt.github.com/eMongo/releases/1.0.0/ (use the URL for the appropriate relsease version) and press **Return**
+Check **eUnit** then click **Finish**
+
+![](http://bryanhunt.github.io/eMongo/web/install/target_definition_5.png)
 
 ###Set the target platform
 
 * Save the target definition file
 * Click **Set as Target Platform** in the editor
 
-![](http://bryanhunt.github.io/eMongo/web/install/target_definition_5.png)
+![](http://bryanhunt.github.io/eMongo/web/install/target_definition_6.png)
