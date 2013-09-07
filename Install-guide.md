@@ -33,7 +33,7 @@ p2/PDE
 
 ###Add the dependencies
 
-The eMongo JUnit utilities depends on eUnit, JUnit, and Hamcrest.  You may use any p2 repository for those dependencies, or you may use my 3rd party library repository.
+The eMongo JUnit utilities depends on eUnit, JUnit, and Hamcrest.  You may use any p2 repository for the JUnit and Hamcrest dependencies, or you may use my 3rd party library repository.
 
 * In the target editor, click **Add...**
 * Select **Software Site** and click **Next**
