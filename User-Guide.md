@@ -49,8 +49,16 @@ This OSGi service provides access to a configured ID factory service. The ID fac
 Configuration
 -------------
 
+Here is an example configuration of a client service for a MongoDB server running on localhost:
+
 ![](http://bryanhunt.github.io/eMongo/web/user/client_config.png)
+
+Here is an example configuration of a database service for the client above:
+
 ![](http://bryanhunt.github.io/eMongo/web/user/db_config.png)
+
+Here is an example configuration of an ID factory service for the database above:
+
 ![](http://bryanhunt.github.io/eMongo/web/user/id_config.png)
 
 Example Client
