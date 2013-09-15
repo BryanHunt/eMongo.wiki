@@ -49,6 +49,10 @@ This OSGi service provides access to a configured ID factory service. The ID fac
 Configuration
 -------------
 
+![](http://bryanhunt.github.io/eMongo/web/user/client_config.png)
+![](http://bryanhunt.github.io/eMongo/web/user/db_config.png)
+![](http://bryanhunt.github.io/eMongo/web/user/id_config.png)
+
 Example Client
 --------------
 
