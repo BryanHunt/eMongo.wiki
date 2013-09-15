@@ -1,7 +1,7 @@
 Introduction
 ------------
 
-This project provides a framework that allows interfacing to [MongoDB](http://www.mongodb.org) through OSGi services.
+This project provides a set of OSGi services for interfacing to [MongoDB](http://www.mongodb.org).
 
 License
 -------
