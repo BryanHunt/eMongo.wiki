@@ -76,3 +76,20 @@ public class MyComponent
 
 MongoDB JUnit Testing
 ---------------------
+
+A JUnit MongoDatabase @Rule is available to assist with unit testing.  The MongoDatabase rule will clean out the database after each test.  The rule has several constructors for flexibility, but also attempts to provide a reasonable set of defaults.  Here is an example unit test:
+
+```java
+public class MyTest
+{
+  @Rule
+  public MongoDatabase database = new MongoDatabase();
+
+  @Test
+  public void testMyFunction()
+  {
+    DB db = database.getMongoDB();
+    ....
+  }
+}
+```
