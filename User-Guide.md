@@ -40,6 +40,12 @@ This OSGi service provides access to a configured MongoDB database. The database
 Mongo ID Factory Service
 ------------------------
 
+This OSGi service provides access to a configured ID factory service. The ID factory is used to generate a sequential ID for records in a collection. The factory stores the latest ID value as a special record in the collection to maintain consistency across reboots. This type of ID can be useful when you need to display the ID of a record to users.  The ID factory service requires a configuration through the ConfigurationAdmin service. Metatype is provided for configuration by a UI such as the Apache Felix Web Console.
+
+**Configuration Properties**
+* alias - the target filter used to bind to the database service in the form: (alias=<alias_of_database_service>)
+* collection - the database collection name
+
 Configuration
 -------------
 
