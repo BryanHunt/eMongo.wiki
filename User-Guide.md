@@ -103,7 +103,7 @@ public class MyTest
   public void testMyFunction()
   {
     DB db = database.getMongoDB();
-    ....
+    ...
   }
 }
 ```
