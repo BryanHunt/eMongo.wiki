@@ -25,7 +25,7 @@ Documentation
 Community
 ---------
 
-Coming soon.
+An [eMongo Google Group](https://groups.google.com/forum/#!forum/emongo) is available for community discussions.
 
 Contributing
 ------------
