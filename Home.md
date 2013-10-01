@@ -8,8 +8,8 @@ License
 
 This project is licensed under [Eclipse Public License 1.0](http://www.eclipse.org/legal/epl-v10.html)
 
-Releases
---------
+Repositories
+------------
 Repositories are available for both [p2](http://www.eclipse.org/equinox/p2/) and [Bndtools](http://bndtools.org).  Right-click on the appropriate link, choose Copy Link, and paste the URL into the corresponding repository tool.
 
 [Releases](https://github.com/BryanHunt/eMongo/releases)
