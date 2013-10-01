@@ -10,7 +10,7 @@ This project is licensed under [Eclipse Public License 1.0](http://www.eclipse.o
 
 Repositories
 ------------
-Repositories are available for both [p2](http://www.eclipse.org/equinox/p2/) and [Bndtools](http://bndtools.org).  Right-click on the appropriate link, choose Copy Link, and paste the URL into the corresponding repository tool.
+Repositories are available for both [p2](http://www.eclipse.org/equinox/p2/) and [Bndtools](http://bndtools.org).  To use the repository: right-click on the appropriate link from the desired release, choose Copy Link, and paste the URL into the corresponding repository tool.
 
 [Releases](https://github.com/BryanHunt/eMongo/releases)
 
