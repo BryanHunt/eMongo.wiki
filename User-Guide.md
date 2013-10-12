@@ -1,5 +1,7 @@
 The eMongo project provides an OSGi service model for MongoDB. Thin wrappers are created on top of the MongoDB driver and registered as OSGi services complete with metatype. If you combine this with the [Apache Fexlx Web Console](http://felix.apache.org/site/apache-felix-web-console.html), building and configuring servers using this environment is greatly simplified. 
 
+![](http://bryanhunt.github.io/eMongo/web/user/services.png)
+
 Mongo Client Provider Service
 -----------------------------
 
