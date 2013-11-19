@@ -48,6 +48,16 @@ The [MongoIdFactory](http://bryanhunt.github.io/eMongo/releases/1.0.0/api/org/ec
 * MongoDatabaseProvider.target - the target filter used to bind to the database service in the form: (alias=alias_of_database_service)
 * collection - the database collection name
 
+MongoLogListener
+----------------
+
+The MongoLogListener is an OSGi component that persists OSGi log entries into a MongoDB collection.  Since this is a component and not a service, there is no public API.  To use this component, simply include the **org.eclipselabs.emongo.log** bundle in your runtime.  The component requires a configuration through the ConfigurationAdmin service. Metatype is provided for configuration by a UI.
+
+**Configuration Properties**
+* MongoDatabaseProvider.target - the target filter used to bind to the database service in the form: (alias=alias_of_database_service)
+* collection - the database collection name
+* maxLevel - the maximum log level to persist - defaults to LogService.LOG_ERROR
+
 Configuration
 -------------
 
