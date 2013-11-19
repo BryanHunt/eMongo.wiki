@@ -58,6 +58,18 @@ The MongoLogListener is an OSGi component that persists OSGi log entries into a 
 * collection - the database collection name
 * maxLevel - the maximum log level to persist - defaults to LogService.LOG_ERROR
 
+Here is an example log entry:
+
+```json
+{ 
+  "_id" : ObjectId("528ac950ef86a96274a8ca41"), 
+  "level" : 3, 
+  "bsn" : "net.springfieldusa.ems.app.email.component", 
+  "time" : ISODate("2013-11-19T02:13:36.628Z"), 
+  "message" : "ServiceEvent REGISTERED", 
+  "pid" : "net.springfieldusa.ems.app.email.component.EmailComponent" 
+}
+```
 Configuration
 -------------
 
