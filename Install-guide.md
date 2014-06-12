@@ -42,7 +42,7 @@ The eMongo JUnit utilities depends on eUnit, JUnit, and Hamcrest.  You may use a
 
 ![](http://bryanhunt.github.io/eMongo/web/install/target_definition_3.png)
 
-###Add the eUnit repository.
+###Add the eUnit repository (optional)
 
 * In the target editor, click **Add...**
 * Select **Software Site** then click **Next**
@@ -51,7 +51,7 @@ Check **eUnit** then click **Finish**
 
 ![](http://bryanhunt.github.io/eMongo/web/install/target_definition_4.png)
 
-###Add the eMongo repository.
+###Add the eMongo repository
 
 * In the target editor, click **Add...**
 * Select **Software Site** then click **Next**
