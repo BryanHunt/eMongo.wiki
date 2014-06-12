@@ -56,7 +56,7 @@ Check **eUnit** then click **Finish**
 * In the target editor, click **Add...**
 * Select **Software Site** then click **Next**
 * Work with: http://bryanhunt.github.com/eMongo/releases/1.0.0/ (use the URL for the appropriate relsease version) and press **Return**
-Check **eUnit** then click **Finish**
+Check **eMongo** then click **Finish**
 
 ![](http://bryanhunt.github.io/eMongo/web/install/target_definition_5.png)
 
