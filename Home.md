@@ -15,10 +15,7 @@ Repositories
 Documentation
 -------------
 
-* [[Install Guide]]
 * [[User Guide]]
-* [API Javadoc](http://bryanhunt.github.com/eMongo/releases/1.0.0/api)
-* [Release Notes](https://github.com/BryanHunt/eMongo/releases)
 
 Community
 ---------
