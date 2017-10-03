@@ -1,43 +1,42 @@
 The eMongo project provides an OSGi service model for MongoDB. Thin wrappers are created on top of the MongoDB driver and registered as OSGi services complete with metatype. If you combine this with the [Apache Fexlx Web Console](http://felix.apache.org/site/apache-felix-web-console.html), building and configuring servers using this environment is greatly simplified. 
 
-![](http://bryanhunt.github.io/eMongo/web/user/services.png)
-
-Mongo Client Provider Service
+Mongo Provider Service
 -----------------------------
 
-The [MongoClientProvider](http://bryanhunt.github.io/eMongo/releases/1.0.0/api/org/eclipselabs/emongo/MongoClientProvider.html) OSGi service provides access to a configured MongoDB driver. While you may use this service directly, you will probably use the MongoDatabaseProvider service in most cases. The client provider service requires a configuration through the ConfigurationAdmin service. Metatype is provided for configuration by a UI. Most of the configuration properties correspond to the attributes of MongoClientOptions in the MongoDB driver.
+The [MongoProvider](https://github.com/BryanHunt/eMongo/blob/master/org.eclipselabs.emongo.client.api/src/org/eclipselabs/emongo/client/MongoProvider.java) OSGi service provides access to a configured MongoDB driver. The implementation of the client provider service [MongoProviderComponent](https://github.com/BryanHunt/eMongo/blob/master/org.eclipselabs.emongo.client.comp/src/org/eclipselabs/emongo/client/comp/MongoProviderComponent.java) requires a configuration through the ConfigurationAdmin service. Metatype is provided for configuration by a UI. Most of the configuration properties correspond to the attributes of MongoClientOptions in the MongoDB driver.
 
 **eMongo Specific Service Properties**
 * uri - the URI of the MongoDB database in the form: mongodb://host[:port] - use a CSV of URIs for a replica set
-* client_id - the unique ID of the client determined by the end user and used to pair the database provider
+* databaseName - the database to connect to
 
 **MongoClientOptions Service Properties**
-* description
+* alwaysUseMBeans
 * connectionsPerHost
-* threadsAllowedToBlockForConnectionMultiplier
-* maxWaitTime
 * connectTimeout
-* socketTimeout
+* cursorFinalizerEnabled
+* description
+* heartbeatConnectTimeout
+* heartbeatFrequency
+* heartbeatSocketTimeout
+* localThreshold
+* maxConnectionIdleTime
+* maxConnectionLifeTime
+* maxWaitTime
+* minConnectionsPerHost
+* minHeartbeatFrequency
+* readPreferenceType
+* readPreferenceTags
+* requiredReplicaSetName
+* serverSelectionTimeout
 * socketKeepAlive
-* autoConnectRetry
-* maxAutoConnectRetryTime
-* continueOnInsertError
+* socketTimeout
+* sslEnabled
+* sslInvalidHostNameAllowed 
+* threadsAllowedToBlockForConnectionMultiplier
 * w
 * wtimeout
 * fsync
 * j
-
-Mongo Database Provider Service
--------------------------------
-
-The [MongoDatabaseProvider](http://bryanhunt.github.io/eMongo/releases/1.0.0/api/org/eclipselabs/emongo/MongoDatabaseProvider.html) OSGi service provides access to a configured MongoDB database. The database provider service requires a configuration through the ConfigurationAdmin service. Metatype is provided for configuration by a UI.
-
-**Configuration Properties**
-* MongoClientProvider.target - the target filter used to bind to the client service in the form: (client_id=client_id_of_client_service)
-* alias - the unique alias typically used as a target filter by clients
-* database - the name of the MongoDB database
-* user - optional user id for authenticating to the MongoDB database
-* password - optional password for authenticating to the MongoDB database
 
 Mongo ID Factory Service
 ------------------------
